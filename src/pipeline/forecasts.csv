@@ -1,16 +1,16 @@
 station,issue_date,target_date,horizon,pred_pm25,risk_prob,alert_level,aqi_category
-downtown,2026-12-22,2026-12-23,1,88.0,0.858,high,Unhealthy
-helwan,2026-12-22,2026-12-23,1,78.5,0.866,high,Unhealthy
-shobra,2026-12-22,2026-12-23,1,94.5,0.855,high,Unhealthy
-new_cairo,2026-12-22,2026-12-23,1,65.6,0.726,high,Unhealthy
-october,2026-12-22,2026-12-23,1,61.5,0.477,warning,Unhealthy
-downtown,2026-12-22,2026-12-24,2,71.3,0.82,high,Unhealthy
-helwan,2026-12-22,2026-12-24,2,65.6,0.861,high,Unhealthy
-shobra,2026-12-22,2026-12-24,2,76.4,0.816,high,Unhealthy
-new_cairo,2026-12-22,2026-12-24,2,49.1,0.62,warning,Unhealthy for Sensitive Groups
-october,2026-12-22,2026-12-24,2,51.0,0.49,none,Unhealthy for Sensitive Groups
-downtown,2026-12-22,2026-12-25,3,67.9,0.848,warning,Unhealthy
-helwan,2026-12-22,2026-12-25,3,59.9,0.799,warning,Unhealthy
-shobra,2026-12-22,2026-12-25,3,72.0,0.82,warning,Unhealthy
-new_cairo,2026-12-22,2026-12-25,3,46.8,0.181,none,Unhealthy for Sensitive Groups
-october,2026-12-22,2026-12-25,3,46.3,0.303,none,Unhealthy for Sensitive Groups
+downtown,2026-12-23,2026-12-24,1,83.5,0.87,high,Unhealthy
+helwan,2026-12-23,2026-12-24,1,91.8,0.893,high,Unhealthy
+shobra,2026-12-23,2026-12-24,1,89.7,0.864,high,Unhealthy
+new_cairo,2026-12-23,2026-12-24,1,65.6,0.718,high,Unhealthy
+october,2026-12-23,2026-12-24,1,68.9,0.795,high,Unhealthy
+downtown,2026-12-23,2026-12-25,2,67.2,0.814,high,Unhealthy
+helwan,2026-12-23,2026-12-25,2,66.3,0.823,high,Unhealthy
+shobra,2026-12-23,2026-12-25,2,72.7,0.825,high,Unhealthy
+new_cairo,2026-12-23,2026-12-25,2,51.3,0.58,warning,Unhealthy for Sensitive Groups
+october,2026-12-23,2026-12-25,2,55.0,0.509,none,Unhealthy for Sensitive Groups
+downtown,2026-12-23,2026-12-26,3,59.2,0.762,warning,Unhealthy
+helwan,2026-12-23,2026-12-26,3,57.2,0.748,warning,Unhealthy
+shobra,2026-12-23,2026-12-26,3,63.1,0.807,warning,Unhealthy
+new_cairo,2026-12-23,2026-12-26,3,49.6,0.549,warning,Unhealthy for Sensitive Groups
+october,2026-12-23,2026-12-26,3,45.0,0.141,none,Unhealthy for Sensitive Groups
