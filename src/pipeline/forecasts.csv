@@ -1,16 +1,16 @@
 station,issue_date,target_date,horizon,pred_pm25,risk_prob,alert_level,aqi_category
-downtown,2026-12-30,2026-12-31,1,63.6,0.507,warning,Unhealthy
-helwan,2026-12-30,2026-12-31,1,64.1,0.333,none,Unhealthy
-shobra,2026-12-30,2026-12-31,1,68.1,0.523,warning,Unhealthy
-new_cairo,2026-12-30,2026-12-31,1,49.1,0.168,none,Unhealthy for Sensitive Groups
-october,2026-12-30,2026-12-31,1,44.6,0.107,none,Unhealthy for Sensitive Groups
-downtown,2026-12-30,2027-01-01,2,66.0,0.73,warning,Unhealthy
-helwan,2026-12-30,2027-01-01,2,57.0,0.553,none,Unhealthy
-shobra,2026-12-30,2027-01-01,2,64.2,0.723,warning,Unhealthy
-new_cairo,2026-12-30,2027-01-01,2,49.4,0.403,none,Unhealthy for Sensitive Groups
-october,2026-12-30,2027-01-01,2,41.6,0.234,none,Unhealthy for Sensitive Groups
-downtown,2026-12-30,2027-01-02,3,68.7,0.906,high,Unhealthy
-helwan,2026-12-30,2027-01-02,3,60.0,0.436,none,Unhealthy
-shobra,2026-12-30,2027-01-02,3,72.8,0.89,high,Unhealthy
-new_cairo,2026-12-30,2027-01-02,3,47.3,0.044,none,Unhealthy for Sensitive Groups
-october,2026-12-30,2027-01-02,3,43.0,0.053,none,Unhealthy for Sensitive Groups
+downtown,2026-12-31,2027-01-01,1,64.8,0.442,warning,Unhealthy
+helwan,2026-12-31,2027-01-01,1,51.6,0.15,none,Unhealthy for Sensitive Groups
+shobra,2026-12-31,2027-01-01,1,64.5,0.425,warning,Unhealthy
+new_cairo,2026-12-31,2027-01-01,1,42.4,0.195,none,Unhealthy for Sensitive Groups
+october,2026-12-31,2027-01-01,1,40.4,0.084,none,Unhealthy for Sensitive Groups
+downtown,2026-12-31,2027-01-02,2,68.4,0.678,warning,Unhealthy
+helwan,2026-12-31,2027-01-02,2,58.3,0.529,none,Unhealthy
+shobra,2026-12-31,2027-01-02,2,63.1,0.662,warning,Unhealthy
+new_cairo,2026-12-31,2027-01-02,2,46.0,0.382,none,Unhealthy for Sensitive Groups
+october,2026-12-31,2027-01-02,2,36.4,0.198,none,Unhealthy for Sensitive Groups
+downtown,2026-12-31,2027-01-03,3,76.7,0.957,high,Unhealthy
+helwan,2026-12-31,2027-01-03,3,68.2,0.632,warning,Unhealthy
+shobra,2026-12-31,2027-01-03,3,78.0,0.965,high,Unhealthy
+new_cairo,2026-12-31,2027-01-03,3,55.2,0.359,none,Unhealthy for Sensitive Groups
+october,2026-12-31,2027-01-03,3,38.5,0.075,none,Unhealthy for Sensitive Groups
